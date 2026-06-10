@@ -36,9 +36,9 @@ img {
 }
 
 .controls {
-    flex: 1;
+    flex: 1.3;
     display: flex;
-    gap: 0.4em;
+    gap: 0.2em;
     align-items: center;
     justify-content: center;
 }
@@ -48,8 +48,16 @@ img {
     display: none;
 }
 
-/* Стили для кастомных кнопок */
-.controls label {
+/* Обёртка для увеличения области клика */
+.click-area {
+    /*outline: 1px solid white;*/
+    display: inline-flex;
+    padding: 0.2em;
+    cursor: pointer;
+}
+
+/* Сама кнопка */
+.btn {
     width: 0.6em;
     height: 0.6em;
     border-radius: 0.3em;
@@ -60,13 +68,13 @@ img {
 }
 
 /* Hover эффект */
-.controls label:hover {
+.click-area:hover .btn {
     border: 1px solid white;
     background-color: white;
 }
 
 /* Активное состояние (выбранная кнопка) */
-.controls input[type="radio"]:checked + label {
+.controls input[type="radio"]:checked + .click-area .btn {
     background-color: transparent;
     border: 1px solid deepskyblue;
 }
