@@ -25,7 +25,7 @@ img {
     display: flex;
     padding: 1rem;
     gap: 1rem;
-    height: 1rem;
+    height: 2rem;
 
 }
 
@@ -38,24 +38,37 @@ img {
 .controls {
     flex: 1;
     display: flex;
-    gap: 0.3em;
+    gap: 0.4em;
     align-items: center;
     justify-content: center;
 }
 
-.control{
+/* Скрываем настоящие радио-кнопки */
+.controls input[type="radio"] {
+    display: none;
+}
+
+/* Стили для кастомных кнопок */
+.controls label {
     width: 0.6em;
     height: 0.6em;
     border-radius: 0.3em;
-    border: 1px solid deepskyblue;
-}
-
-.active{
-    background-color: transparent;
-}
-
-.inactive{
     background-color: deepskyblue;
+    border: 1px solid deepskyblue;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Hover эффект */
+.controls label:hover {
+    border: 1px solid white;
+    background-color: white;
+}
+
+/* Активное состояние (выбранная кнопка) */
+.controls input[type="radio"]:checked + label {
+    background-color: transparent;
+    border: 1px solid deepskyblue;
 }
 
 
