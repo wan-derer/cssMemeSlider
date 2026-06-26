@@ -7,27 +7,34 @@
 </head>
 <body>
 <div class="slider">
-    <div class="image">
-        <img src="img/meme1.png" alt="meme">
+  <input type="radio" name="slide" id="meme1" checked>
+  <input type="radio" name="slide" id="meme2">
+  <input type="radio" name="slide" id="meme3">
+  <input type="radio" name="slide" id="meme4">
+
+  <div class="image">
+    <img src="img/meme1.png" class="slide-img" data-slide="1" alt="meme1">
+    <img src="img/meme2.png" class="slide-img" data-slide="2" alt="meme2">
+    <img src="img/meme3.png" class="slide-img" data-slide="3" alt="meme3">
+    <img src="img/meme4.png" class="slide-img" data-slide="4" alt="meme4">
+  </div>
+  <div class="panel">
+    <div class="name">
+      <span class="name-text name1">MEME 1</span>
+      <span class="name-text name2">MEME 2</span>
+      <span class="name-text name3">MEME 3</span>
+      <span class="name-text name4">MEME 4</span>
     </div>
-    <div class="panel">
-        <div class="name">MEME 1</div>
-        <div class="controls">
-            <input type="radio" name="slide" id="slide1" checked>
-            <label for="slide1" class="click-area"><span class="btn"></span></label>
-
-            <input type="radio" name="slide" id="slide2">
-            <label for="slide2" class="click-area"><span class="btn"></span></label>
-
-            <input type="radio" name="slide" id="slide3">
-            <label for="slide3" class="click-area"><span class="btn"></span></label>
-
-            <input type="radio" name="slide" id="slide4">
-            <label for="slide4" class="click-area"><span class="btn"></span></label>
-        </div>
+    <div class="controls">
+      <label for="meme1" class="click-area"><span class="btn"></span></label>
+      <label for="meme2" class="click-area"><span class="btn"></span></label>
+      <label for="meme3" class="click-area"><span class="btn"></span></label>
+      <label for="meme4" class="click-area"><span class="btn"></span></label>
     </div>
-
+  </div>
 </div>
+
+
 
 </body>
 </html>

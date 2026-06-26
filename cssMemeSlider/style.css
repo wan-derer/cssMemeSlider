@@ -6,27 +6,42 @@ body {
 }
 
 div {
-    border: 1px solid white;
+    /*border: 1px solid white; !* для отладки *!*/
 }
 
-.slider {
-
-
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
 }
 
 img {
     margin: 1rem;
     border-radius: 1rem;
+    /*animation: slideIn 0.3s;*/
+}
 
+.image {
+    overflow: hidden;
+ }
+
+.slide-img {
+  display: none;
+  margin: 1rem;
+  border-radius: 1rem;
 }
 
 .panel {
-    color: white;
     display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: white;
     padding: 1rem;
     gap: 1rem;
     height: 2rem;
-
 }
 
 .name {
@@ -44,13 +59,14 @@ img {
 }
 
 /* Скрываем настоящие радио-кнопки */
-.controls input[type="radio"] {
+.slider > input[type="radio"],
+.name-text {
     display: none;
 }
 
 /* Обёртка для увеличения области клика */
 .click-area {
-    /*outline: 1px solid white;*/
+    /*outline: 1px solid white;*/ /* для отладки */
     display: inline-flex;
     padding: 0.2em;
     cursor: pointer;
@@ -74,10 +90,27 @@ img {
 }
 
 /* Активное состояние (выбранная кнопка) */
-.controls input[type="radio"]:checked + .click-area .btn {
+#meme1:checked ~ .panel .controls label[for="meme1"] .btn,
+#meme2:checked ~ .panel .controls label[for="meme2"] .btn,
+#meme3:checked ~ .panel .controls label[for="meme3"] .btn,
+#meme4:checked ~ .panel .controls label[for="meme4"] .btn {
     background-color: transparent;
     border: 1px solid deepskyblue;
 }
 
+/* Меняем картинку */
+/* Анимация при переключении */
+#meme1:checked ~ .image .slide-img[data-slide="1"],
+#meme2:checked ~ .image .slide-img[data-slide="2"],
+#meme3:checked ~ .image .slide-img[data-slide="3"],
+#meme4:checked ~ .image .slide-img[data-slide="4"] {
+  display: block;
+  animation: slideIn 0.3s ease-out;
+}
 
+/* Меняем текст */
+#meme1:checked ~ .panel .name .name1 { display: inline; }
+#meme2:checked ~ .panel .name .name2 { display: inline; }
+#meme3:checked ~ .panel .name .name3 { display: inline; }
+#meme4:checked ~ .panel .name .name4 { display: inline; }
 
