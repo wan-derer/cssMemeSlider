@@ -1,12 +1,12 @@
 body {
-    background: black;
-    display: flex;
-    justify-content: center;
-    padding: 1rem;
+  background: black;
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
 }
 
 div {
-    /*border: 1px solid white; !* для отладки *!*/
+  /*border: 1px solid white; !* для отладки *!*/
 }
 
 @keyframes slideIn {
@@ -19,14 +19,14 @@ div {
 }
 
 img {
-    margin: 1rem;
-    border-radius: 1rem;
-    /*animation: slideIn 0.3s;*/
+  margin: 1rem;
+  border-radius: 1rem;
+  /*animation: slideIn 0.3s;*/
 }
 
 .image {
-    overflow: hidden;
- }
+  overflow: hidden;
+}
 
 .slide-img {
   display: none;
@@ -35,58 +35,58 @@ img {
 }
 
 .panel {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    color: white;
-    padding: 1rem;
-    gap: 1rem;
-    height: 2rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  color: white;
+  padding: 1rem;
+  gap: 1rem;
+  height: 2rem;
 }
 
 .name {
-    flex: 7;
-    align-content: center;
-    padding-left: 0.5em;
+  flex: 7;
+  align-content: center;
+  padding-left: 0.5em;
 }
 
 .controls {
-    flex: 1.3;
-    display: flex;
-    gap: 0.2em;
-    align-items: center;
-    justify-content: center;
+  flex: 1.3;
+  display: flex;
+  gap: 0.2em;
+  align-items: center;
+  justify-content: center;
 }
 
 /* Скрываем настоящие радио-кнопки */
 .slider > input[type="radio"],
 .name-text {
-    display: none;
+  display: none;
 }
 
 /* Обёртка для увеличения области клика */
 .click-area {
-    /*outline: 1px solid white;*/ /* для отладки */
-    display: inline-flex;
-    padding: 0.2em;
-    cursor: pointer;
+  /*outline: 1px solid white;*/ /* для отладки */
+  display: inline-flex;
+  padding: 0.2em;
+  cursor: pointer;
 }
 
 /* Сама кнопка */
 .btn {
-    width: 0.6em;
-    height: 0.6em;
-    border-radius: 0.3em;
-    background-color: deepskyblue;
-    border: 1px solid deepskyblue;
-    cursor: pointer;
-    transition: all 0.2s ease;
+  width: 0.6em;
+  height: 0.6em;
+  border-radius: 0.3em;
+  background-color: deepskyblue;
+  border: 1px solid deepskyblue;
+  cursor: pointer;
+  transition: all 0.2s ease;
 }
 
 /* Hover эффект */
 .click-area:hover .btn {
-    border: 1px solid white;
-    background-color: white;
+  border: 1px solid white;
+  background-color: white;
 }
 
 /* Активное состояние (выбранная кнопка) */
@@ -94,8 +94,8 @@ img {
 #meme2:checked ~ .panel .controls label[for="meme2"] .btn,
 #meme3:checked ~ .panel .controls label[for="meme3"] .btn,
 #meme4:checked ~ .panel .controls label[for="meme4"] .btn {
-    background-color: transparent;
-    border: 1px solid deepskyblue;
+  background-color: transparent;
+  border: 1px solid deepskyblue;
 }
 
 /* Меняем картинку */
@@ -109,8 +109,19 @@ img {
 }
 
 /* Меняем текст */
-#meme1:checked ~ .panel .name .name1 { display: inline; }
-#meme2:checked ~ .panel .name .name2 { display: inline; }
-#meme3:checked ~ .panel .name .name3 { display: inline; }
-#meme4:checked ~ .panel .name .name4 { display: inline; }
+#meme1:checked ~ .panel .name .name1 {
+  display: inline;
+}
+
+#meme2:checked ~ .panel .name .name2 {
+  display: inline;
+}
+
+#meme3:checked ~ .panel .name .name3 {
+  display: inline;
+}
+
+#meme4:checked ~ .panel .name .name4 {
+  display: inline;
+}
 
